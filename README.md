@@ -24,8 +24,7 @@ Administración de sistemas de archivos y gestión de flujos de datos en entorno
 
 La interfaz de línea de comandos (CLI) es una herramienta esencial para el desarrollo de software.
 Permite una interacción directa con el kernel del sistema operativo mediante un intérprete de
-comandos o Shell, en este caso, Bash. Según Shotts (2019), la CLI ofrece eficiencia y capacidad
-de automatización que las interfaces gráficas no poseen (p. 15).
+comandos o Shell, en este caso, Bash. Según Shotts (2019), la CLI ofrece eficiencia y capacidad de automatización que las interfaces gráficas no poseen (p. 15). Bajo esta premisa, la presente práctica se enfoca en el uso de Git Bash como puente de comunicación, permitiendo al estudiante ejecutar operaciones de bajo nivel que son fundamentales para el despliegue de software y la administración de entornos de desarrollo modernos.
 
 Conceptos clave aplicados:
 
@@ -45,33 +44,42 @@ Conceptos clave aplicados:
 
 
 4. CONOCIMIENTOS PREVIOS
+Para el desarrollo óptimo de esta práctica, el estudiante debe poseer:
 
-Para realizar esta práctica, el estudiante necesita:
+Fundamentos de CLI: Navegación en entornos Unix-like y gestión de permisos básicos.
 
-    - Manejo básico de la terminal Git Bash.
-    - Uso del editor de texto nano.
-    - Conceptos básicos de rutas relativas (../).
+Edición de archivos en terminal: Familiaridad con el editor nano o vim (modos de inserción y guardado).
 
+Gestión de rutas: Diferenciación entre rutas absolutas y relativas, y el uso de comodines (wildcards).
+
+Conceptos de Control de Versiones: Ciclo de trabajo básico de Git (Staging, Commit, Push).
 
 5. OBJETIVOS A ALCANZAR
+Arquitectura de Directorios: Diseñar e implementar estructuras jerárquicas escalables siguiendo estándares de organización de proyectos.
 
-    - Implementar una estructura jerárquica de carpetas para un proyecto.
-    - Manipular archivos de texto mediante herramientas nativas de la shell.
-    - Gestionar el historial de comandos para auditoría técnica.
+Manipulación de Data Streams: Operar con redireccionadores de flujo (>, >>) y tuberías (|) para el procesamiento de texto.
 
+Auditoría y Trazabilidad: Documentar el flujo de trabajo mediante la exportación del historial de comandos (history) para validación técnica.
 
-6. EQUIPO NECESARIO
+Interoperabilidad entre Entornos: Validar la persistencia de datos entre el subsistema de terminal y la interfaz gráfica del SO host.
 
-    - Computador con Windows 11.
-    - Terminal Git Bash (MINGW64).
-    - Cuenta de GitHub para el repositorio.
+6. EQUIPO Y SOFTWARE NECESARIO
+Hardware: Computador con arquitectura x64/ARM compatible con virtualización.
 
+Sistema Operativo: Windows 10/11 con Git for Windows instalado.
 
-7. MATERIAL DE APOYO
+Entorno de Línea de Comandos: Terminal Git Bash (emulador MINGW64).
 
-    - Documentación oficial de GNU Bash.
-    - Guía de la asignatura "Tendencias Tecnológicas".
+Plataforma de Colaboración: Cuenta activa en GitHub y llave SSH configurada para autenticación segura.
 
+7. MATERIAL DE APOYO Y REFERENCIAS
+Cheat Sheets de Bash: Referencias rápidas para comandos de manipulación de archivos.
+
+Documentación de Proyectos: Guía de buenas prácticas de la asignatura "Tendencias Tecnológicas".
+
+Manuales de GNU Coreutils: Documentación sobre comandos esenciales como mkdir, touch y cat.
+
+Recursos de Git: Pro Git Book para la sincronización de archivos con repositorios remotos
 
 8. PROCEDIMIENTO
 
@@ -117,11 +125,7 @@ fundamental en la administración de sistemas.
 
 9. RESULTADOS ESPERADOS
 
-Se logró dominar el flujo de creación y manipulación de archivos en entorno Bash, incluyendo
-la organización jerárquica de directorios, la escritura de contenido mediante redirección de
-flujos y el uso del editor nano. Los resultados fueron también verificados visualmente desde
-el Explorador de Archivos de Windows, confirmando que los cambios realizados en la terminal
-se reflejan correctamente en el sistema de archivos del sistema operativo.
+Se consolidó el dominio sobre el ciclo de vida de archivos y directorios en el entorno Bash. Esto incluyó la estructuración jerárquica del sistema, la edición de archivos mediante el editor nano y la gestión de flujos de datos a través de redirecciones. La integridad de las operaciones fue validada mediante el Explorador de Archivos de Windows, confirmando la sincronización bidireccional y la correcta persistencia de los cambios en el sistema de archivos host
 
     ![alt text](image-3.png)
 
