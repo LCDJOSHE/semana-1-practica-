@@ -1,0 +1,15 @@
+Informe de Práctica: Comandos Linux
+Estudiante:Jose Miguel Gutierrez Peñarreta
+Carrera: Desarrollo de Software
+
+1. Marco Teórico (APA)
+La interfaz de línea de comandos en Linux es un entorno fundamental para la interacción directa con el sistema operativo. Según Shotts (2019), el dominio de instrucciones básicas permite al usuario realizar tareas de administración de archivos de manera rápida y precisa. Comandos como mkdir facilitan la organización de directorios, mientras que operadores como > y >> permiten gestionar la salida de datos, ya sea sobrescribiendo o agregando contenido en archivos existentes.
+
+Referencia:
+Shotts, W. (2019). The Linux Command Line. No Starch Press.
+
+2. Procedimiento realizado
+En esta práctica se inició creando un directorio con el nombre proyecto_comandos para organizar los archivos de trabajo. Luego, se generó y editó el archivo notas.txt, aplicando diferentes comandos para copiar información y eliminar archivos innecesarios. Estas acciones permitieron familiarizarse con la gestión básica de archivos dentro del sistema Linux.
+
+3. Reflexión final
+La práctica permitió afianzar conocimientos sobre el manejo de archivos en la terminal, especialmente en lo relacionado con la diferencia entre reemplazar contenido y añadir información adicional. Este aprendizaje es clave para evitar errores en la manipulación de datos y mejorar la eficiencia al trabajar en entornos Linux.

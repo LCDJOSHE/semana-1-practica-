@@ -1,0 +1,123 @@
+    1  cd escritotio
+    2  cd""
+    3  cd"
+    4  cd..
+    5  cd ..
+    6  cd escritotio
+    7  cd escritorio
+    8  cd documents
+    9  cd my_life
+   10  cd my-life
+   11  cd "C:\Users\joshe\Documents\my-life"
+   12  git init
+   13  ls -1
+   14  ls -a
+   15  git add .
+   16  git status
+   17  git commit -m "mis primeras historias"
+   18  git add .
+   19  git statues "Historias de la escuela"
+   20  git commit statuess "Historias de la escuela"
+   21  git log
+   22  cd documents
+   23  cd "Cabdidatos-2025"
+   24  cd "canditados-2024"
+   25  cd "candidatos-2025"
+   26  cd "Candidatos-2025"
+   27  git init
+   28  git add index.html
+   29  git commit -m  "Estructura de archivo principal"
+   30  git add candidato.html
+   31  git add candidato2.html
+   32  git add candidato3.html
+   33  git commit
+   34  git log 
+   35  cd "C:\Users\joshe\Documents\candidatos2.0"
+   36  git init
+   37  git add index.html
+   38  git commit -m "Hom Semi vacio"
+   39  git push
+   40  git commit -m "Home terminado"
+   41  git add index.html
+   42  git commit -m "Home Completo"
+   43  git add candidatouno.html
+   44  git commit -m "candidatouno terminado"
+   45  git push
+   46  git add candidatodos.html
+   47  git commit -m "candidatodos terminado"
+   48  git push
+   49  git add candidatotres.html
+   50  git commit -m "candidatotres terminado"
+   51  git push
+   52  git log
+   53  git remote add origin https://github.com/LCDJOSHE/trabajo-en-clase-.git
+   54  git branch -M main
+   55  git push -u origin main
+   56  cd C:\Users\joshe\Documents\Recovery-pass
+   57  cd "C:\Users\joshe\Documents\Recovery-pass"
+   58  git init
+   59  git add
+   60  cd 
+   61  cd "C:\Users\joshe\Documents\auth"
+   62  git init
+   63  git add
+   64  git commit -m "Inicio"
+   65  git push
+   66  gid add
+   67  git add .
+   68  git commit -m "Inicio terminado"
+   69  git push
+   70  git add
+   71  git add .
+   72  git commit -m "inicio css"
+   73  git push
+   74  cd "C:\Users\joshe\Documents\auth"
+   75  git init
+   76  git add index.html
+   77  cd ..
+   78  cd auth2
+   79  git init
+   80  git add index.html
+   81  git commit -m "Inicio vacio"
+   82  git add
+   83  git add .
+   84  git commit -m "inicio"
+   85  git add .
+   86  git commit -m "estilizado"
+   87  git add .
+   88  git commit -m "estilizado terminado"
+   89  git add .
+   90  git commit -m "Terminado"
+   91  git push
+   92  git remote add origin https://github.com/LCDJOSHE/TRabajo-2-clases.git
+   93  git branch -M main
+   94  git push -u origin main
+   95  cd documents 
+   96  mkdir Profe_caro
+   97  cd profe_caro
+   98  mkdir semana-1-practica
+   99  mkdir documentos imagenes scripts
+  100  mkdir documentos imagenes scripts~
+  101  [200~touch documentos/notas.txt
+  102  touch documentos/resumen.txt
+  103  touch documentos/tarea-s1-Jose_Gutierrez.txt
+  104  cd semana-1-practica
+  105  cd documents
+  106  cd documentos 
+  107  touch documentos/notas.txt
+  108  touch documentos/resumen.txt
+  109  touch documentos/tarea-s1-Jose_Gutierrez.txt
+  110  touch tarea-s1-Jose_Gutierrez.txt
+  111  ls -R
+  112  cd ..
+  113  ls -R
+  114  nano documentos/resumen.txt
+  115  cat documentos/resumen.txt
+  116  echo "Practica de comandos Linux - Semana 1" > documentos/resumen.txt
+  117  echo "Estudiante: Jose Miguel Gutierrez" >> documentos/resumen.txt
+  118  echo "Materia: Tendencias Tecnologicas" >> documentos/resumen.txt
+  119  cat documentos/resumen.txt
+  120  cp documentos/notas.txt scripts/backup_notas.txt
+  121  mv scripts/backup_notas.txt imagenes/
+  122  rm imagenes/backup_notas.txt
+  123  history > tarea-s1-jose_gutierrez.txt
